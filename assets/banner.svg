@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">Library Management System</title>
+  <desc id="description">A Java Swing desktop library system using SQLite and JDBC.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14213d"/>
+      <stop offset="1" stop-color="#245b87"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78c6e7"/>
+      <stop offset="1" stop-color="#d8f3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="28" fill="url(#background)"/>
+  <circle cx="1060" cy="50" r="180" fill="#ffffff" opacity=".045"/>
+  <circle cx="1105" cy="280" r="170" fill="#78c6e7" opacity=".08"/>
+  <g transform="translate(78 70)">
+    <path d="M12 12c37-14 72-12 105 5v126c-32-17-68-19-105-5z" fill="url(#book)"/>
+    <path d="M117 17c34-17 69-19 106-5v126c-37-14-73-12-106 5z" fill="#ffffff"/>
+    <path d="M117 17v126" fill="none" stroke="#245b87" stroke-width="8"/>
+    <path d="M35 44h58M35 68h58M35 92h58M140 44h58M140 68h58M140 92h58" fill="none" stroke="#245b87" stroke-linecap="round" stroke-width="6" opacity=".58"/>
+  </g>
+  <text x="370" y="118" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="1">LIBRARY MANAGEMENT</text>
+  <text x="374" y="164" fill="#d9e8f4" font-family="Segoe UI, Arial, sans-serif" font-size="23">A local-first desktop application for modern library workflows</text>
+  <g transform="translate(374 202)" fill="#b8d7e9" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+    <text x="0" y="0">JAVA SWING</text>
+    <circle cx="118" cy="-5" r="3" fill="#78c6e7"/>
+    <text x="136" y="0">SQLITE</text>
+    <circle cx="218" cy="-5" r="3" fill="#78c6e7"/>
+    <text x="236" y="0">JDBC</text>
+  </g>
+</svg>

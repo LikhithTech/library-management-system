@@ -1,0 +1,6 @@
+bookID,title,authors,average_rating,isbn,isbn13,language_code,num_pages,ratings_count,text_reviews_count,publication_date,publisher
+100001,"CI Sample: Data, Tests","Casey Example",4.5,0000000001,9780000000001,eng,120,0,0,1/1/2020,Example Press
+100002,"CI Sample: Unicode — Library","Morgan Example",4.2,0000000002,9780000000002,eng,180,0,0,2/2/2021,Example Press
+100002,"Duplicate Book ID","Taylor Example",4.0,0000000003,9780000000003,eng,100,0,0,3/3/2022,Example Press
+not-an-id,"Malformed Identifier","Jordan Example",4.0,0000000004,9780000000004,eng,100,0,0,4/4/2023,Example Press
+100005,, "Missing Title",4.0,0000000005,9780000000005,eng,100,0,0,5/5/2024,Example Press

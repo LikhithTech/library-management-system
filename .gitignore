@@ -1,0 +1,25 @@
+# Build outputs and compiled bytecode.
+/bin/
+/build/
+/dist/
+*.class
+
+# Local SQLite files may contain administrator or member information.
+*.db*
+*.sqlite*
+*.bak
+*.backup
+*.journal
+*.shm
+
+# Temporary exports, logs, and editor/OS artifacts.
+*.tmp
+*.log
+.idea/
+.vscode/*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Workspace-injected telemetry hooks are not project files.
+/.github/modernize/
